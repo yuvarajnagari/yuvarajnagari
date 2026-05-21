@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there 👋 I'm Yuvaraj
 
-<!--
-**yuvarajnagari/yuvarajnagari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 DevOps Engineer
 
-Here are some ideas to get you started:
+Passionate about Cloud, Automation, and Infrastructure Engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Skills
+- AWS
+- Terraform
+- Docker
+- Kubernetes
+- Linux
+- Ansible
+- Git & GitHub
+- CI/CD
+
+### 📚 Currently Learning
+- Kubernetes
+- DevOps Automation
+- Cloud Infrastructure
+- CI/CD Pipelines
+
+### 📌 Projects
+- Terraform AWS EC2 Deployment
+- Dockerized Web Applications
+- Ansible Automation Projects
+- Kubernetes Deployments
+
+### 📫 Connect With Me
+- GitHub: https://github.com/yuvarajnagari
